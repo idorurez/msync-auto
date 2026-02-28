@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MsyncAuto" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#9b59b6</item>
+        <item name="colorPrimaryVariant">#8e44ad</item>
+        <item name="colorOnPrimary">#ffffff</item>
+        <item name="android:statusBarColor">#1a1a2e</item>
+        <item name="android:navigationBarColor">#1a1a2e</item>
+    </style>
+</resources>
